@@ -151,6 +151,10 @@
 "lat": 36.57484,
 "lon": 139.23942
 },
+"kingston, ontario, canada|ca": {
+"lat": 44.30542,
+"lon": -76.42838
+},
 "kuwait|kw": {
 "lat": 29.2734,
 "lon": 47.49795
@@ -210,6 +214,8 @@
 "lat": 52.47609,
 "lon": -71.82587
 },
+"queen's university - electrical and computing engineering, smith engineering, kingston, ontario|ca": null,
+"queen's university - electrical and computing engineering, smith engineering|ca": null,
 "riverdale country school, bronx, new york|us": {
 "lat": 40.89889,
 "lon": -73.89961
