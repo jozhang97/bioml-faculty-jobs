@@ -1651,6 +1651,26 @@
 "on": "2026-11-28",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3580762/senior-ai-engineer-ai-automation-and-data-engineering/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3580810/open-source-research-software-engineer-product-0652-job-88105-bids/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3580811/open-source-research-software-engineer-agentic-ai-0652-job-88097-bids/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3580813/assistant-project-scientist-igi-s-entrepreneurial-fellows-program-innovative-genomics-institute/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3580820/open-source-research-software-engineer-user-interfaces-0652-job-88093-bids/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
 "on": "2026-11-16",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -2475,6 +2495,10 @@
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38060744/assistant-director-for-fiscal-compliance-and-accounting/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
 "https://jobs.chronicle.com/job/38060853/lecturer-in-comparative-biomedical-and-one-health-sciences-poultry-science/": {
 "on": "2026-11-05",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -2714,6 +2738,10 @@
 "https://jobs.chronicle.com/job/38067985/ai-engineer-connectomics-pipelines/": {
 "on": "2026-11-18",
 "why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38068129/department-chair-and-professor-of-kinesiology-and-health/": {
+"on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://jobs.chronicle.com/job/38068306/scientific-engagement-lead/": {
 "on": "2026-11-19",
@@ -3002,6 +3030,10 @@
 "https://jobs.sciencecareers.org/job/680805/senior-platform-engineer/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/680812/faculty-positions-physical-science-and-technology-in-shanghaitech-university/": {
+"on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://jobs.sciencecareers.org/job/680815/senior-software-engineer/": {
 "on": "2026-11-05",
@@ -3371,6 +3403,14 @@
 "on": "2026-11-27",
 "why": "title is not a faculty rank"
 },
+"https://jobs.sciencecareers.org/job/681424/scientist-advanced-genome-technologies-plant-biology-institute/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681429/assistant-or-associate-professor-tenure-track/": {
+"on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
 "on": "2026-11-28",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3481,6 +3521,22 @@
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179622289": {
 "on": "2026-11-20",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179625525": {
+"on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179627241": {
+"on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179627496": {
+"on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179627509": {
+"on": "2026-12-01",
 "why": "no AI-for-science or computational-biology fit in the posting"
 }
 }
