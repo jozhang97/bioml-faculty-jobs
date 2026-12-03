@@ -12,6 +12,7 @@
 "lat": 33.90003,
 "lon": 35.48238
 },
+"american university of beirut-maroun semaan faculty of engineering and architecture|ca": null,
 "american university of beirut|lb": {
 "lat": 33.90003,
 "lon": 35.48238
@@ -51,6 +52,10 @@
 "cambridge, maryland, united states|us": {
 "lat": 38.57005,
 "lon": -76.07727
+},
+"canada|ca": {
+"lat": 61.06669,
+"lon": -107.99171
 },
 "center for infectious disease research, westlake university|cn": null,
 "chapel hill, north carolina, united states|us": {

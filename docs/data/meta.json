@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02T12:02:07+00:00",
+ "generated_at": "2026-12-03T16:11:37+00:00",
  "scope_id": "bioml-v1",
- "today": "2026-12-02",
+ "today": "2026-12-03",
  "repo": "jozhang97/bioml-faculty-jobs",
  "site_url": "https://jozhang97.github.io/bioml-faculty-jobs/",
  "counts": {
   "open": 427,
-  "closed": 198,
+  "closed": 204,
   "new_this_run": 6
  },
  "domains": {
@@ -60,11 +60,11 @@
    "id": "sciencecareers",
    "name": "Science Careers (AAAS)",
    "ok": true,
-   "listed": 223,
+   "listed": 228,
    "new_matches": 2,
    "error": null,
-   "checked_at": "2026-12-02T11:52:25+00:00",
-   "seconds": 72.6
+   "checked_at": "2026-12-03T15:56:04+00:00",
+   "seconds": 147.8
   },
   {
    "id": "chronicle",
@@ -73,18 +73,18 @@
    "listed": 700,
    "new_matches": 3,
    "error": null,
-   "checked_at": "2026-12-02T11:53:37+00:00",
-   "seconds": 113.4
+   "checked_at": "2026-12-03T15:58:32+00:00",
+   "seconds": 308.4
   },
   {
    "id": "insidehighered",
    "name": "Inside Higher Ed Careers",
    "ok": true,
-   "listed": 733,
+   "listed": 736,
    "new_matches": 1,
    "error": null,
-   "checked_at": "2026-12-02T11:55:31+00:00",
-   "seconds": 93.9
+   "checked_at": "2026-12-03T16:03:40+00:00",
+   "seconds": 185.1
   },
   {
    "id": "the_unijobs",
@@ -93,18 +93,18 @@
    "listed": 0,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-02T11:57:05+00:00",
+   "checked_at": "2026-12-03T16:06:46+00:00",
    "seconds": 14.0
   },
   {
    "id": "higheredjobs",
    "name": "HigherEdJobs",
    "ok": true,
-   "listed": 398,
+   "listed": 394,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-02T11:57:18+00:00",
-   "seconds": 288.3
+   "checked_at": "2026-12-03T16:07:00+00:00",
+   "seconds": 276.3
   }
  ],
  "rejected_submissions": [],
@@ -129,6 +129,6 @@
   "international": "Outside the US",
   "unknown": "Type not identified"
  },
- "requests_made": 391,
- "geocode_lookups": 1
+ "requests_made": 615,
+ "geocode_lookups": 2
 }
