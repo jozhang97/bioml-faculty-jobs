@@ -147,6 +147,10 @@
 "on": "2026-11-06",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3510167/principal-data-analyst/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3510262/bioinformatician-a-b/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -163,9 +167,17 @@
 "on": "2026-11-06",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3513876/research-collaboration-coord-boyd-ai-center-/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3514729/assistant-professor-of-business-analytics-ai-ml-fall-2027/": {
 "on": "2026-11-05",
 "why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://careers.insidehighered.com/job/3518406/data-analyst-department-of-radiology-/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
 },
 "https://careers.insidehighered.com/job/3524950/full-stack-developer-and-ai-web-technologist/": {
 "on": "2026-11-05",
@@ -699,6 +711,10 @@
 "on": "2026-11-06",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://careers.insidehighered.com/job/3560386/makerspace-and-building-manager-senior-education-program-administrator-p5-/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3560394/assistant-associate-professor-computer-engineering/": {
 "on": "2026-11-05",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -965,6 +981,10 @@
 },
 "https://careers.insidehighered.com/job/3568117/operations-manager/": {
 "on": "2026-11-06",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3568408/biostatistics-senior-analyst-prevent-institute/": {
+"on": "2026-12-04",
 "why": "title is not a faculty rank"
 },
 "https://careers.insidehighered.com/job/3568482/program-director-ai-transformation/": {
@@ -1751,6 +1771,10 @@
 "on": "2026-12-03",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3581808/manager-ai-and-research-computing-initiatives-is-and-t-research-computing/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3581813/alliance-director-diagnostics-carb-x-remote-worldwide-/": {
 "on": "2026-12-03",
 "why": "title is not a faculty rank"
@@ -1765,6 +1789,30 @@
 },
 "https://careers.insidehighered.com/job/3581942/regulatory-assistant-cancer-trials/": {
 "on": "2026-12-03",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3582023/assistant-coach-football/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3582117/assistant-professor-faculty-position-in-the-department-of-biology-future-of-healthy-aging/": {
+"on": "2026-12-04",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://careers.insidehighered.com/job/3582271/assistant-professor-of-kinesiology-exercise-science-kinesiology-nutrition-and-health/": {
+"on": "2026-12-04",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://careers.insidehighered.com/job/3582378/clinical-research-data-coordinator/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3582595/assistant-scientist-biology/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3582596/ops-receptionist/": {
+"on": "2026-12-04",
 "why": "title is not a faculty rank"
 },
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
@@ -2667,6 +2715,10 @@
 "on": "2026-11-10",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38063684/associate-director-academic-and-research-safety/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
 "https://jobs.chronicle.com/job/38063724/director-of-applied-ai-and-academic-innovation-and-co-director-for-the-center-for-ai-enablement/": {
 "on": "2026-11-10",
 "why": "title is not a faculty rank"
@@ -3010,6 +3062,22 @@
 "https://jobs.chronicle.com/job/38072421/devops-engineer/": {
 "on": "2026-12-03",
 "why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38073280/administrative-coordinator-institute-for-biomedical-informatics-ibi-/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38073289/it-business-analyst-senior-specialist/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38073401/research-scholar-oral-biology/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38073634/tenured-faculty-researcher-in-neuroimaging-brain-health-and-disease/": {
+"on": "2026-12-04",
+"why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
@@ -3587,6 +3655,10 @@
 "on": "2026-12-03",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://jobs.sciencecareers.org/job/681485/it-service-desk-manager/": {
+"on": "2026-12-04",
+"why": "title is not a faculty rank"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
 "on": "2026-11-28",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3713,6 +3785,10 @@
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179627509": {
 "on": "2026-12-01",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179631442": {
+"on": "2026-12-04",
 "why": "no AI-for-science or computational-biology fit in the posting"
 }
 }

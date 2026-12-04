@@ -41,6 +41,10 @@
 "lat": 37.87084,
 "lon": -122.27286
 },
+"bethesda, maryland, united states|us": {
+"lat": 38.98127,
+"lon": -77.12336
+},
 "beyotime biotech inc, shanghai|cn": null,
 "beyotime biotech inc|cn": null,
 "biology department, mcgill university, quebec|ca": null,
@@ -203,6 +207,8 @@
 "lat": -41.50008,
 "lon": 172.83441
 },
+"niaid, nih, bethesda, maryland|us": null,
+"niaid, nih|us": null,
 "nyu langone health, new york city, new york|us": {
 "lat": 40.74345,
 "lon": -73.97222
@@ -214,6 +220,10 @@
 "poland|pl": {
 "lat": 52.21593,
 "lon": 19.13442
+},
+"polytechnique montreal, montréal, quebec|ca": {
+"lat": 45.50474,
+"lon": -73.61338
 },
 "quebec, canada|ca": {
 "lat": 52.47609,
