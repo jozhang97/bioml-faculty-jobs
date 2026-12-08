@@ -743,6 +743,10 @@
 "on": "2026-11-06",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3561451/psychiatrist/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3561529/developer-ii-institute-for-data-intensive-engineering-and-science-/": {
 "on": "2026-11-06",
 "why": "title is not a faculty rank"
@@ -1897,6 +1901,14 @@
 },
 "https://careers.insidehighered.com/job/3584009/bioinformatics-analyst-lead-som-institute-for-genome-sciences/": {
 "on": "2026-12-06",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3584263/biology-instructor-human-anatomy-and-physiology-/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3584301/biotechnology-program-director/": {
+"on": "2026-12-08",
 "why": "title is not a faculty rank"
 },
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
@@ -3167,6 +3179,34 @@
 "on": "2026-12-05",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38074212/bioinformatics-analyst-lead-som-institute-for-genome-sciences/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38074322/foundations-of-biology-teaching-specialist-biol-1961-or-biol-3004/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38074421/software-development-engineers/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38074423/research-technicians/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38074448/professional-track-assistant-professor-position-in-ai-and-journalism/": {
+"on": "2026-12-08",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38074640/biotechnology-program-director/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38074645/research-scholar-in-rna-biology-and-rare-neurological-diseases/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3751,6 +3791,10 @@
 "on": "2026-12-04",
 "why": "title is not a faculty rank"
 },
+"https://jobs.sciencecareers.org/job/681494/faculty-professor-associate-full-time/": {
+"on": "2026-12-08",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.sciencecareers.org/job/681499/herbert-and-florence-irving-assistant-associate-professor-of-computer-science/": {
 "on": "2026-12-05",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3765,6 +3809,30 @@
 },
 "https://jobs.sciencecareers.org/job/681510/head-of-molecular-engineering-plant-biology-institute/": {
 "on": "2026-12-06",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681513/general-manager-eagle-and-child-pub/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681514/multiskilled-maintenance-engineer/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681515/senior-ml-infrastructure-engineer/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681516/people-and-engagement-associate/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681521/associate-director-of-the-surveillance-research-program-srp-/": {
+"on": "2026-12-08",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681522/three-open-positions-in-biology-at-the-university-of-miami/": {
+"on": "2026-12-08",
 "why": "title is not a faculty rank"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
