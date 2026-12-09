@@ -141,6 +141,8 @@
 "iit delhi abu dhabi|ae": null,
 "institute for quantitative biosciences, the university of tokyo|jp": null,
 "institute of automation, chinese academy of sciences|cn": null,
+"institute of biochemical sciences. college of life science, taipei|tw": null,
+"institute of biochemical sciences. college of life science|tw": null,
 "institute of biomedical sciences, academia sinica|tw": {
 "lat": 25.04397,
 "lon": 121.61451
@@ -272,6 +274,10 @@
 "st. jude children's research hospital, memphis, tennessee|us": {
 "lat": 35.1537,
 "lon": -90.04345
+},
+"taipei, taiwan|tw": {
+"lat": 25.03752,
+"lon": 121.56368
 },
 "tempe, arizona, united states|us": {
 "lat": 33.42551,
