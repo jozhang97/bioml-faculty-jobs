@@ -3455,6 +3455,18 @@
 "on": "2026-12-12",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38077686/provost-american-university-of-bahrain-/": {
+"on": "2026-12-14",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38077698/temporary-faculty-mathematical-sciences/": {
+"on": "2026-12-14",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38077719/temporary-faculty-chemistry/": {
+"on": "2026-12-14",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
 "why": "no AI-for-science or computational-biology fit in the posting"
