@@ -475,6 +475,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38060153/assistant-associate-or-full-professor/"
+   },
+   {
+    "id": "chronicle",
+    "name": "The Chronicle of Higher Education Jobs",
+    "url": "https://jobs.chronicle.com/job/38060152/assistant-associate-or-full-teaching-professor/"
    }
   ],
   "ranks": [
@@ -26278,7 +26283,7 @@
  },
  {
   "id": "cf1624f8d2",
-  "title": "Associate or Full Professor in Rural and Indigenous Aging and Cognitive Health & Associate Director",
+  "title": "Assistant, Associate or Full Professor in Indigenous and Rural Aging and Cognitive Health",
   "institution": "University of Minnesota",
   "inst_types": [
    "masters",
@@ -26313,14 +26318,17 @@
    }
   ],
   "ranks": [
+   "assistant",
    "associate",
-   "full"
+   "full",
+   "open"
   ],
-  "rank_label": "Associate / Full",
+  "rank_label": "Open rank",
   "tenure": [
+   "tenure-track",
    "tenured"
   ],
-  "tenure_label": "Tenured",
+  "tenure_label": "Tenure-track or Tenured",
   "domains": [
    "drug_discovery",
    "health",
@@ -26334,12 +26342,12 @@
   "date_posted": "2026-10-08",
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-16",
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-16",
   "review_date": null,
   "review_text": "",
   "deadline": null,
   "deadline_text": "",
-  "listing_expires": "2027-02-01",
+  "listing_expires": "2027-02-15",
   "until_filled": true,
   "effort": {},
   "effort_label": "",
@@ -26349,7 +26357,7 @@
   "employment": "Full-Time",
   "salary": "Competitive Salary",
   "board_job_type": "",
-  "summary": "About the Job Associate or Full Professor in Rural and Indigenous Aging and Cognitive Health & Associate Director of the Memory Keepers Medical Discovery Team - Memory Keepers Medical Discovery Team – Health Equity The Memory Keepers Medical Discovery Team-Health Equity (MK-MDT) at the University of Minnesota Medical School, Duluth campus, invites applications for an Associate Professor or Full Professor. This is a…",
+  "summary": "About the Job Assistant, Associate or Full Professor in Indigenous and Rural Aging and Cognitive Health Memory Keepers Medical Discovery Team – Health Equity The Memory Keepers Medical Discovery Team-Health Equity (MK-MDT) at the University of Minnesota Medical School, Duluth campus, invites applications for an Assistant Professor, Associate Professor, or Full Professor. This is a tenure-track or tenured position…",
   "status": "open",
   "closed_reason": null,
   "priority": "normal",

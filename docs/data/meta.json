@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:55:08+00:00",
+ "generated_at": "2026-12-16T22:05:11+00:00",
  "scope_id": "bioml-v1",
  "today": "2026-12-16",
  "repo": "jozhang97/bioml-faculty-jobs",
@@ -7,7 +7,7 @@
  "counts": {
   "open": 403,
   "closed": 278,
-  "new_this_run": 4
+  "new_this_run": 0
  },
  "domains": {
   "foundations": {
@@ -60,31 +60,31 @@
    "id": "sciencecareers",
    "name": "Science Careers (AAAS)",
    "ok": true,
-   "listed": 215,
-   "new_matches": 3,
+   "listed": 216,
+   "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-16T06:38:48+00:00",
-   "seconds": 66.7
+   "checked_at": "2026-12-16T21:48:26+00:00",
+   "seconds": 40.9
   },
   {
    "id": "chronicle",
    "name": "The Chronicle of Higher Education Jobs",
    "ok": true,
-   "listed": 704,
-   "new_matches": 1,
+   "listed": 702,
+   "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-16T06:39:55+00:00",
-   "seconds": 120.7
+   "checked_at": "2026-12-16T21:49:07+00:00",
+   "seconds": 78.5
   },
   {
    "id": "insidehighered",
    "name": "Inside Higher Ed Careers",
    "ok": true,
-   "listed": 728,
+   "listed": 729,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-16T06:41:55+00:00",
-   "seconds": 87.8
+   "checked_at": "2026-12-16T21:50:25+00:00",
+   "seconds": 76.9
   },
   {
    "id": "the_unijobs",
@@ -93,18 +93,18 @@
    "listed": 0,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-16T06:43:23+00:00",
-   "seconds": 14.0
+   "checked_at": "2026-12-16T21:51:42+00:00",
+   "seconds": 13.7
   },
   {
    "id": "higheredjobs",
    "name": "HigherEdJobs",
    "ok": true,
-   "listed": 1008,
+   "listed": 1171,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-16T06:43:37+00:00",
-   "seconds": 690.6
+   "checked_at": "2026-12-16T21:51:56+00:00",
+   "seconds": 795.1
   }
  ],
  "rejected_submissions": [],
@@ -129,6 +129,6 @@
   "international": "Outside the US",
   "unknown": "Type not identified"
  },
- "requests_made": 656,
+ "requests_made": 674,
  "geocode_lookups": 0
 }

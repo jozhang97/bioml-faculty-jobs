@@ -2059,7 +2059,15 @@
 "on": "2026-12-16",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3586877/open-rank-faculty-in-neuroscience-and-regenerative-medicine/": {
+"on": "2026-12-16",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://careers.insidehighered.com/job/3586896/temporary-athletic-trainer/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3587084/it-project-leader-for-computer-allocations-sas-computing/": {
 "on": "2026-12-16",
 "why": "title is not a faculty rank"
 },
@@ -3546,6 +3554,10 @@
 "https://jobs.chronicle.com/job/38078834/forensic-pathologist/": {
 "on": "2026-12-16",
 "why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38079138/lecturer-track-faculty-position-specializing-in-biotechnology-biomanufacturing/": {
+"on": "2026-12-16",
+"why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
