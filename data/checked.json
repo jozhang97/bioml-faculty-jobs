@@ -2031,6 +2031,10 @@
 "on": "2026-12-12",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3586459/associate-scientist-senior-associate-scientist/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3586595/junior-assistant-specialist-genetics-genomics-integrative-biology/": {
 "on": "2026-12-15",
 "why": "title is not a faculty rank"
@@ -2046,6 +2050,18 @@
 "https://careers.insidehighered.com/job/3586700/assistant-professor-marine-and-coastal-biology/": {
 "on": "2026-12-15",
 "why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://careers.insidehighered.com/job/3586792/ft-computer-information-systems-instructor/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3586793/ft-computer-science-instructor/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3586896/temporary-athletic-trainer/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
 },
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
 "on": "2026-11-16",
@@ -3467,6 +3483,14 @@
 "on": "2026-12-12",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38077607/associate-scientist-senior-associate-scientist/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38077634/associate-scientist/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
 "https://jobs.chronicle.com/job/38077640/posdoctoral-position-in-cancer-biology-hpv-virology-translational-therapeutics/": {
 "on": "2026-12-12",
 "why": "title is not a faculty rank"
@@ -3489,6 +3513,38 @@
 },
 "https://jobs.chronicle.com/job/38078208/clinical-laboratory-bioinformatics-medical-director-rank-dependent-on-qualifications/": {
 "on": "2026-12-15",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38078326/library-assistant-public-services/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38078390/ai-curriculum-coordinator-grants-funded-position/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38078478/biology-faculty-anatomy-and-physiology-10-month/": {
+"on": "2026-12-16",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38078479/biology-faculty-general-10-month/": {
+"on": "2026-12-16",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38078631/space-cryobiology-biodiversity-and-lunar-biorepository-research/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38078677/senior-director-of-development-/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38078808/assistant-professor-of-kinesiology-exercise-science-kinesiology-nutrition-and-health/": {
+"on": "2026-12-16",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38078834/forensic-pathologist/": {
+"on": "2026-12-16",
 "why": "title is not a faculty rank"
 },
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
@@ -4171,6 +4227,10 @@
 "on": "2026-12-15",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://jobs.sciencecareers.org/job/681590/associate-full-professor-of-outbreak-science/": {
+"on": "2026-12-16",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.sciencecareers.org/job/681591/staff-associate-i-vickovic-lab-nygc-columbia-engineering-/": {
 "on": "2026-12-15",
 "why": "title is not a faculty rank"
@@ -4185,6 +4245,14 @@
 },
 "https://jobs.sciencecareers.org/job/681606/physiologist-yield-and-photosynthesis-plant-biology-institute/": {
 "on": "2026-12-15",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681623/synthetic-biologist-yield-and-photosynthesis-plant-biology-institute/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681625/research-infrastructure-specialist-plant-biology-institute/": {
+"on": "2026-12-16",
 "why": "title is not a faculty rank"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
@@ -4361,6 +4429,10 @@
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179637198": {
 "on": "2026-12-11",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179639666": {
+"on": "2026-12-16",
 "why": "no AI-for-science or computational-biology fit in the posting"
 }
 }
