@@ -2195,6 +2195,14 @@
 "on": "2026-12-18",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3589409/associate-full-project-scientist-protist-cultivation-and-genomics/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3589567/open-rank-pediatric-critical-care-physician/": {
+"on": "2026-12-19",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
 "on": "2026-11-16",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3695,6 +3703,10 @@
 "on": "2026-12-17",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38079716/assistant-professor-academic-clinician-hematopathologist-department-of-pathology-and-laboratory/": {
+"on": "2026-12-19",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.chronicle.com/job/38079737/bioinformation-b/": {
 "on": "2026-12-17",
 "why": "title is not a faculty rank"
@@ -3709,6 +3721,18 @@
 },
 "https://jobs.chronicle.com/job/38080552/research-technicians/": {
 "on": "2026-12-18",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38080712/professor-of-physics-tenured-tenure-track-open-rank-/": {
+"on": "2026-12-19",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38080760/ai-systems-and-operations-specialist/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38080944/associate-scientist-chemistry-and-biochemistry/": {
+"on": "2026-12-19",
 "why": "title is not a faculty rank"
 },
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
@@ -4427,6 +4451,10 @@
 "on": "2026-12-17",
 "why": "title is not a faculty rank"
 },
+"https://jobs.sciencecareers.org/job/681661/fluidic-system-engineer-pathogen/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
 "https://jobs.sciencecareers.org/job/681662/senior-electronics-r-and-d-engineer-pathogen/": {
 "on": "2026-12-18",
 "why": "title is not a faculty rank"
@@ -4450,6 +4478,26 @@
 "https://jobs.sciencecareers.org/job/681669/open-rank-tenure-track-faculty-member-precision-nutrition/": {
 "on": "2026-12-18",
 "why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.sciencecareers.org/job/681675/scientific-expert-writer-clinical-development/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681676/scientific-expert-writer-drug-discovery/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681678/laboratory-systems-product-owner/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681679/senior-automation-scientist/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681680/scientific-project-manager-generative-biology-institute/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
 "on": "2026-11-28",
