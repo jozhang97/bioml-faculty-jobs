@@ -2203,6 +2203,10 @@
 "on": "2026-12-18",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3588944/associate-athletics-director-sports-medicine/": {
+"on": "2026-12-21",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3588950/custodian-i-monday-friday-2-15pm-10-45pm-/": {
 "on": "2026-12-18",
 "why": "title is not a faculty rank"
@@ -2238,6 +2242,18 @@
 "https://careers.insidehighered.com/job/3589749/research-professional-ii-lamb/": {
 "on": "2026-12-20",
 "why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3590190/administrative-specialist-ii/": {
+"on": "2026-12-21",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3590192/research-assistant-professor-in-cancer-biology-and-immunology/": {
+"on": "2026-12-21",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://careers.insidehighered.com/job/3590198/open-rank-professor-of-biology-biomedical-sciences-research-intensive-/": {
+"on": "2026-12-21",
+"why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
 "on": "2026-11-16",
@@ -3775,6 +3791,14 @@
 "on": "2026-12-19",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38081155/biology-assistant-professor-non-tenure-track-/": {
+"on": "2026-12-21",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://jobs.chronicle.com/job/38081225/senior-health-policy-analyst/": {
+"on": "2026-12-21",
+"why": "title is not a faculty rank"
+},
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4547,6 +4571,14 @@
 "on": "2026-12-20",
 "why": "title is not a faculty rank"
 },
+"https://jobs.sciencecareers.org/job/681683/doctoral-positions-at-the-international-max-planck-research-school/": {
+"on": "2026-12-21",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681686/faculty-positions-in-the-advanced-leukemia-therapies-and-research-center-jr152492/": {
+"on": "2026-12-21",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
 "on": "2026-11-28",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4735,12 +4767,24 @@
 "on": "2026-12-16",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://www.higheredjobs.com/details.cfm?JobCode=179640228": {
+"on": "2026-12-21",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179641561": {
 "on": "2026-12-17",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179642540": {
 "on": "2026-12-17",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179642704": {
+"on": "2026-12-21",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179643364": {
+"on": "2026-12-21",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179645576": {
