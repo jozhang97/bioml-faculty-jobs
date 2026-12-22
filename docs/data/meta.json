@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T22:00:07+00:00",
+ "generated_at": "2026-12-22T20:16:08+00:00",
  "scope_id": "bioml-v1",
- "today": "2026-12-21",
+ "today": "2026-12-22",
  "repo": "jozhang97/bioml-faculty-jobs",
  "site_url": "https://jozhang97.github.io/bioml-faculty-jobs/",
  "counts": {
-  "open": 405,
-  "closed": 297,
-  "new_this_run": 5
+  "open": 401,
+  "closed": 303,
+  "new_this_run": 2
  },
  "domains": {
   "foundations": {
@@ -60,31 +60,31 @@
    "id": "sciencecareers",
    "name": "Science Careers (AAAS)",
    "ok": true,
-   "listed": 213,
-   "new_matches": 1,
+   "listed": 210,
+   "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-21T21:42:53+00:00",
-   "seconds": 50.2
+   "checked_at": "2026-12-22T19:56:48+00:00",
+   "seconds": 74.0
   },
   {
    "id": "chronicle",
    "name": "The Chronicle of Higher Education Jobs",
    "ok": true,
-   "listed": 701,
-   "new_matches": 3,
+   "listed": 702,
+   "new_matches": 1,
    "error": null,
-   "checked_at": "2026-12-21T21:43:43+00:00",
-   "seconds": 94.7
+   "checked_at": "2026-12-22T19:58:02+00:00",
+   "seconds": 156.4
   },
   {
    "id": "insidehighered",
    "name": "Inside Higher Ed Careers",
    "ok": true,
-   "listed": 731,
+   "listed": 732,
    "new_matches": 1,
    "error": null,
-   "checked_at": "2026-12-21T21:45:17+00:00",
-   "seconds": 84.7
+   "checked_at": "2026-12-22T20:00:39+00:00",
+   "seconds": 85.5
   },
   {
    "id": "the_unijobs",
@@ -93,18 +93,18 @@
    "listed": 0,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-21T21:46:42+00:00",
-   "seconds": 13.7
+   "checked_at": "2026-12-22T20:02:04+00:00",
+   "seconds": 13.9
   },
   {
    "id": "higheredjobs",
    "name": "HigherEdJobs",
    "ok": true,
-   "listed": 1114,
+   "listed": 1130,
    "new_matches": 0,
    "error": null,
-   "checked_at": "2026-12-21T21:46:56+00:00",
-   "seconds": 790.6
+   "checked_at": "2026-12-22T20:02:18+00:00",
+   "seconds": 829.3
   }
  ],
  "rejected_submissions": [],
@@ -129,6 +129,6 @@
   "international": "Outside the US",
   "unknown": "Type not identified"
  },
- "requests_made": 690,
+ "requests_made": 769,
  "geocode_lookups": 0
 }
