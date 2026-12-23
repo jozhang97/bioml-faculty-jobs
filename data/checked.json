@@ -483,6 +483,10 @@
 "on": "2026-11-06",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3549777/instructional-faculty-ft-biotechnology/": {
+"on": "2026-12-23",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://careers.insidehighered.com/job/3550042/instructor-in-statistical-genetics-of-substance-use-disorders/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -2271,6 +2275,14 @@
 "on": "2026-12-22",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3590714/penn-medicine-clinician/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3590715/bioinformation-b/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
 "on": "2026-11-16",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3843,6 +3855,22 @@
 "on": "2026-12-22",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38082188/penn-medicine-clinician/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38082191/bioinformation-b/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38082201/project-manager-ai-studio-in-the-center-for-artificial-intelligence/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38082280/academic-associate-dean-division-of-science-foundations/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4635,6 +4663,14 @@
 "on": "2026-12-22",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://jobs.sciencecareers.org/job/681716/financial-accountant/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681717/procurement-category-lead-it/": {
+"on": "2026-12-23",
+"why": "title is not a faculty rank"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
 "on": "2026-11-28",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4811,6 +4847,10 @@
 "on": "2026-12-17",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://www.higheredjobs.com/details.cfm?JobCode=179636298": {
+"on": "2026-12-23",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179636633": {
 "on": "2026-12-22",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4873,6 +4913,10 @@
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179647321": {
 "on": "2026-12-22",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179649406": {
+"on": "2026-12-23",
 "why": "no AI-for-science or computational-biology fit in the posting"
 }
 }
