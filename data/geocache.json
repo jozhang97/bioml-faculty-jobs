@@ -77,6 +77,10 @@
 "chip at boston children's hospital, boston, massachusetts|us": null,
 "chip at boston children's hospital|us": null,
 "city university of hong kong|hk": null,
+"crg, barcelona|es": {
+"lat": 41.38527,
+"lon": 2.19459
+},
 "department of food science and human nutrition, fort collins, colorado|us": null,
 "department of food science and human nutrition|us": null,
 "department of molecular & cellular biology, guelph, ontario|ca": null,
@@ -325,6 +329,8 @@
 "lat": 53.52682,
 "lon": -113.52449
 },
+"university of british columbia - school of biomedical engineering, vancouver, british columbia|ca": null,
+"university of british columbia - school of biomedical engineering|ca": null,
 "university of hong kong|hk": null,
 "university of macau|mo": null,
 "university of maryland center for environmental science (umces), cambridge, maryland|us": null,
@@ -352,6 +358,10 @@
 "université de sherbrooke, service des ressources humaines|ca": null,
 "unversity of california, berkeley, berkeley, california|us": null,
 "unversity of california, berkeley|us": null,
+"vancouver, british columbia, canada|ca": {
+"lat": 49.26087,
+"lon": -123.11395
+},
 "vanke school of public health, tsinghua university, beijing|cn": null,
 "vanke school of public health, tsinghua university|cn": null,
 "vinuniversity, hanoi city|vn": {

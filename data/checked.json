@@ -2283,6 +2283,46 @@
 "on": "2026-12-23",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3590964/software-applications-developer-lead-ai-enablement-and-solutions-development-dts-/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3590986/professor-of-biology-biology-for-majors-/": {
+"on": "2026-12-24",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://careers.insidehighered.com/job/3591026/study-coordinator/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591027/study-coordinator/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591028/data-coordinator/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591031/study-coordinator/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591032/study-coordinator/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591156/administrative-coordinator-office-of-academic-excellence-and-engagement-in-the-school-of-arts-/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591307/student-assistant-perry-college-of-mathematics-computing-and-sciences-project/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3591308/open-rank-professor-of-natural-resources-management/": {
+"on": "2026-12-24",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.chronicle.com/job/298920/hku-professoriate-recruitment-medicine-/": {
 "on": "2026-11-16",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -3871,6 +3911,26 @@
 "on": "2026-12-23",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38082607/academic-scholar-pediatric-hematology-oncology-health-disparities-research/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38082723/science-data/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38082936/assistant-appe-director/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38082937/electronic-and-continuing-resources-librarian/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://jobs.chronicle.com/job/38083027/research-services-professional-open-rank-intermediate-to-senior-level-/": {
+"on": "2026-12-24",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://jobs.sciencecareers.org/job/669844/assistant-professor-cellular-molecular-neuroscience/": {
 "on": "2026-11-10",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4671,6 +4731,14 @@
 "on": "2026-12-23",
 "why": "title is not a faculty rank"
 },
+"https://jobs.sciencecareers.org/job/681719/dean-college-of-sciences-and-mathematics/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681723/automation-scientist/": {
+"on": "2026-12-24",
+"why": "title is not a faculty rank"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179579157": {
 "on": "2026-11-28",
 "why": "no AI-for-science or computational-biology fit in the posting"
@@ -4835,8 +4903,20 @@
 "on": "2026-12-05",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
+"https://www.higheredjobs.com/details.cfm?JobCode=179633744": {
+"on": "2026-12-24",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
 "https://www.higheredjobs.com/details.cfm?JobCode=179634231": {
 "on": "2026-12-06",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179635014": {
+"on": "2026-12-24",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179635124": {
+"on": "2026-12-24",
 "why": "no AI-for-science or computational-biology fit in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179635203": {
@@ -4917,6 +4997,10 @@
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179649406": {
 "on": "2026-12-23",
+"why": "no AI-for-science or computational-biology fit in the posting"
+},
+"https://www.higheredjobs.com/details.cfm?JobCode=179649934": {
+"on": "2026-12-24",
 "why": "no AI-for-science or computational-biology fit in the posting"
 }
 }
