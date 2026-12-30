@@ -123,7 +123,12 @@
 "lat": 43.54605,
 "lon": -80.24933
 },
+"hainan bielefeld university of applied sciences (biuh), hainan|cn": null,
 "hainan bielefeld university of applied sciences (biuh)|cn": null,
+"hainan, china|cn": {
+"lat": 19.2,
+"lon": 109.6
+},
 "hangzhou, zhejiang, china|cn": {
 "lat": 30.24896,
 "lon": 120.20523
@@ -191,6 +196,10 @@
 "macau|mo": null,
 "mcgill university, faculty of medicine and health sciences, department of biomedical engineering, montréal, quebec|ca": null,
 "mcgill university, faculty of medicine and health sciences, department of biomedical engineering|ca": null,
+"mohamed bin zayed university of artificial intelligence, abu dhabi|ae": {
+"lat": 24.43249,
+"lon": 54.61838
+},
 "mohamed bin zayed university of artificial intelligence|ae": {
 "lat": 24.43249,
 "lon": 54.61838
