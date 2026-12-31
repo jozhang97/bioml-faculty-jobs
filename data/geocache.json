@@ -230,6 +230,10 @@
 },
 "niaid, nih, bethesda, maryland|us": null,
 "niaid, nih|us": null,
+"northeastern university, portland, maine|us": {
+"lat": 43.67893,
+"lon": -70.25464
+},
 "nyu langone health, new york city, new york|us": {
 "lat": 40.74345,
 "lon": -73.97222
